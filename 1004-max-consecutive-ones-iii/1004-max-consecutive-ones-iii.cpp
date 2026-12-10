@@ -5,7 +5,7 @@ public:
         int max_len=0,zeros=0;
         while(r<n){
             if(nums[r]==0) zeros++;
-            while(zeros>k){
+            if(zeros>k){
                 if(nums[l]==0)zeros--;
                 l++;
             }
