@@ -7,7 +7,7 @@ public:
         while(r<s.size()){
             hash[s[r]-'A']++;
             max_freq=max(max_freq,hash[s[r]-'A']);
-            while((r-l+1)-max_freq >k){
+            if((r-l+1)-max_freq >k){
                 hash[s[l]-'A']--;
                 l++;
             }
