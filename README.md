@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/HiteshDabhi2008/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2418-sort-the-people](https://github.com/HiteshDabhi2008/LeetCode/tree/master/2418-sort-the-people) |
 | [3110-score-of-a-string](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3516-find-closest-person](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3516-find-closest-person) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/HiteshDabhi2008/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/HiteshDabhi2008/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/HiteshDabhi2008/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3894-traffic-signal-color](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
