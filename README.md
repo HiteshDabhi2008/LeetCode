@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0268-missing-number) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0268-missing-number) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0258-add-digits) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/HiteshDabhi2008/LeetCode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/HiteshDabhi2008/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -320,4 +323,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0075-sort-colors) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/HiteshDabhi2008/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
